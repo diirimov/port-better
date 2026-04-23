@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website coded from scratch using HTML, CSS, and JavaScript.">
+  <title>Diyar Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <div class="logo">Diyar<span>Portfolio</span></div>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="tag">Student Portfolio</p>
+          <h1>Hello, I’m Diyar</h1>
+          <p class="intro">
+            I am a student interested in web development, UI design, and creating responsive websites from scratch.
+            This portfolio shows my projects, skills, and contact information in a clean and modern layout.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h2>Quick Overview</h2>
+          <ul>
+            <li>Responsive design for mobile, tablet, and desktop</li>
+            <li>Custom HTML, CSS, and JavaScript</li>
+            <li>Accessible navigation and layout</li>
+            <li>Interactive effects and smooth scrolling</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container two-col">
+        <div>
+          <p class="section-label">About Me</p>
+          <h2>Who I Am</h2>
+          <p>
+            I am learning front-end development and practicing how to build websites that are both functional and visually appealing.
+            My goal is to improve my coding skills while creating projects that are easy to use on any device.
+          </p>
+          <p>
+            I enjoy working on layouts, styling pages with CSS, and making websites responsive through media queries.
+          </p>
+        </div>
+        <div class="info-box">
+          <h3>Education & Interests</h3>
+          <p>University student focused on technology, design, and problem solving.</p>
+          <p>Interested in portfolio websites, product pages, and clean user interfaces.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <p class="section-label">Projects</p>
+        <h2>Featured Work</h2>
+        <div class="card-grid">
+          <article class="project-card">
+            <h3>Travel Blog Layout</h3>
+            <p>A responsive page design for sharing travel guides, stories, and recommendations.</p>
+            <span class="pill">HTML/CSS</span>
+          </article>
+          <article class="project-card">
+            <h3>Online Shop Mockup</h3>
+            <p>An e-commerce inspired interface with product cards, categories, and a flexible layout.</p>
+            <span class="pill">HTML/CSS/JS</span>
+          </article>
+          <article class="project-card">
+            <h3>Student Dashboard</h3>
+            <p>A simple dashboard concept showing statistics, quick links, and task sections.</p>
+            <span class="pill">Responsive UI</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="container">
+        <p class="section-label">Skills</p>
+        <h2>What I Use</h2>
+        <div class="skills-grid">
+          <div class="skill-box">HTML5</div>
+          <div class="skill-box">CSS3</div>
+          <div class="skill-box">JavaScript</div>
+          <div class="skill-box">Responsive Design</div>
+          <div class="skill-box">Wireframing</div>
+          <div class="skill-box">Basic Accessibility</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="extras section">
+      <div class="container">
+        <p class="section-label">Extras</p>
+        <h2>Extra Features Included</h2>
+        <div class="card-grid extras-grid">
+          <article class="project-card">
+            <h3>Dark Mode Toggle</h3>
+            <p>Users can switch between light and dark theme.</p>
+          </article>
+          <article class="project-card">
+            <h3>Smooth Scrolling</h3>
+            <p>Navigation links scroll smoothly to each section.</p>
+          </article>
+          <article class="project-card">
+            <h3>Animated Hover Effects</h3>
+            <p>Cards and buttons have subtle hover animations.</p>
+          </article>
+          <article class="project-card">
+            <h3>Mobile Navigation Menu</h3>
+            <p>A collapsible menu improves usability on smaller screens.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container two-col">
+        <div>
+          <p class="section-label">Contact</p>
+          <h2>Get In Touch</h2>
+          <p>If you would like to contact me, you can use the form layout below as part of the portfolio design.</p>
+        </div>
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name">
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="Your email">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message"></textarea>
+
+          <button class="btn primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© 2026 Diyar Portfolio. Built from scratch with HTML, CSS, and JavaScript.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
